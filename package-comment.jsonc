@@ -6,7 +6,7 @@
   "description": "%extension.description%",
   // "description": "一个强大的变量名转换插件，支持多种使用方式，支持大/小驼峰、下划线、连字符、空格/点分隔、大/小写等常用命名方式转换。 A powerful variable naming conversion extension. You can use it in many ways. Support camel, pascal, snake, kebab(spinal), space, dot, lower, upper case, and more.",
   // 版本号
-  "version": "3.0.3-alpha.2",
+  "version": "3.0.3-alpha.3",
   // logo
   // 2026-.10.18 更新：VSCode Marketplace 要求不超过 1024x1024
   "icon": "image/logo.compressed.png",
@@ -15,7 +15,7 @@
   "engines": {
     "vscode": "^1.100.0"
   },
-  "packageManager": "pnpm@12.11.2",
+  "packageManager": "pnpm@12.29.0",
   "categories": [
     "Other"
   ],
@@ -950,6 +950,7 @@
     "pretest": "pnpm run compile && pnpm run lint && pnpm run check:i18n",
     "lint": "eslint src",
     "check:i18n": "node scripts/check-i18n.mjs",
+    "changelog": "node scripts/changelog.mjs",
     "l10n:export": "vscode-l10n-dev export --outDir ./l10n ./src",
     "test": "vscode-test",
     "package": "npx @vscode/vsce package",

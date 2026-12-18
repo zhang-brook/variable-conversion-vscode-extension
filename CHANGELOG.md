@@ -25,6 +25,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 -->
 
+## 3.0.3-alpha.3
+
+### Internal
+
+- Upgrade the pinned pnpm version from 12.16.1 to 12.29.0.
+- Refresh locked development dependencies, including `@types/node`, `@types/vscode`, `eslint` and `typescript-eslint`.
+- Sync the `package-comment.jsonc` manifest mirror with `package.json`, adding the `changelog` script and the current pnpm version.
+
 ## 3.0.3-alpha.2
 
 ### Internal
